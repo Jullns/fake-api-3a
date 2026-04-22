@@ -1,0 +1,29 @@
+{
+    "cursos": [
+        {
+            "id": 1,
+            "nome":"Desenvolvimento de Sistemas",
+            "disciplinas": ["WEB III", "PAM II", "Sistemas Embarcados", "IPSSI"],
+            "carga-horaria": 1200
+        },
+        {
+            "id": 2,
+            "nome":"Informática para Internet",
+            "disciplinas": ["WEB III", "PAM II", "Sistemas Embarcados", "IPSSI"],
+            "carga-horaria": 1200
+        },
+        {
+            "id": 3,
+            "nome":"Informática",
+            "disciplinas": ["Segurança Digital", " Suporte ao Usuário", "Operação e Configuração de Aplicativos", " Modelagem de Banco de Dados"],
+            "carga-horaria": 1200
+        },
+        {
+            "id": 3,
+            "nome":"Desenvolvimento de Sistemas Modular",
+            "disciplinas": ["WEB III", "PAM II", "Sistemas Embarcados", "IPSSI"],
+            "carga-horaria": 1200
+        }
+
+    ]
+}
